@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#153d35">
+  <meta name="description" content="Ethio Learn - Learn, Practice and Achieve">
+  <title>Ethio Learn | Education Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="brand">
+      <span class="brand-icon">🎓</span>
+      <span>Ethio <strong>Learn</strong></span>
+    </a>
+
+    <select id="languageSelect" aria-label="Choose language">
+      <option value="en">English</option>
+      <option value="om">Afaan Oromo</option>
+      <option value="am">አማርኛ</option>
+    </select>
+
+    <button id="loginBtn" class="login-btn">Login</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="hero-tag" id="heroTag">YOUR EDUCATION, YOUR FUTURE</span>
+      <h1 id="heroTitle">Learn Today.<br>Lead Tomorrow.</h1>
+      <p id="heroText">
+        Discover courses, study materials and examinations
+        in one learning platform.
+      </p>
+      <a href="#courses" class="hero-btn" id="exploreBtn">
+        Explore Courses →
+      </a>
+    </section>
+
+    <section class="welcome section">
+      <h2 id="welcomeTitle">Welcome to Ethio Learn</h2>
+      <p id="welcomeText">
+        A learning platform for high school and university students.
+      </p>
+    </section>
+
+    <section class="section" id="courses">
+      <div class="section-heading">
+        <div>
+          <h2 id="coursesTitle">Explore Courses</h2>
+          <p id="coursesSubtitle">Choose your learning category.</p>
+        </div>
+      </div>
+
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Search courses..."
+        aria-label="Search courses"
+      >
+
+      <div class="course-grid" id="courseList"></div>
+    </section>
+
+    <section class="features section">
+      <h2 id="featuresTitle">Learning Tools</h2>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span>📚</span>
+          <h3 id="notesTitle">Study Notes</h3>
+          <p id="notesText">Read learning materials.</p>
+        </article>
+        <article class="feature-card">
+          <span>📝</span>
+          <h3 id="examTitle">Examinations</h3>
+          <p id="examText">Practice and test your knowledge.</p>
+        </article>
+        <article class="feature-card">
+          <span>🤖</span>
+          <h3 id="tutorTitle">AI Tutor</h3>
+          <p id="tutorText">Get help understanding subjects.</p>
+        </article>
+        <article class="feature-card">
+          <span>🧮</span>
+          <h3 id="gpaTitle">GPA Calculator</h3>
+          <p id="gpaText">Calculate academic performance.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Ethio Learn. Learn • Practice • Achieve.</p>
+  </footer>
+
+  <nav class="bottom-nav">
+    <a href="#" class="active">🏠 <span id="navHome">Home</span></a>
+    <a href="#courses">📚 <span id="navCourses">Courses</span></a>
+    <a href="#featuresTitle">📝 <span id="navStudy">Study</span></a>
+    <a href="#" id="navProfile">👤 <span id="navAccount">Account</span></a>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
